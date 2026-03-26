@@ -1,0 +1,91 @@
+{
+  "convs": [
+    {
+      "id": 3,
+      "phone": "8081036468",
+      "name": "maksudan",
+      "updated_at": "2026-03-19 18:57:40"
+    },
+    {
+      "id": 2,
+      "phone": "6294854141",
+      "name": "vivek",
+      "updated_at": "2026-03-19 18:57:32"
+    },
+    {
+      "id": 1,
+      "phone": "9472551780",
+      "name": "Ritesh",
+      "updated_at": "2026-03-19 18:57:23"
+    }
+  ],
+  "msgs": [
+    {
+      "id": 52,
+      "phone": "8304332693",
+      "role": "user",
+      "created_at": "2026-03-19 18:57:59"
+    },
+    {
+      "id": 51,
+      "phone": "8304332693",
+      "role": "user",
+      "created_at": "2026-03-19 18:57:43"
+    },
+    {
+      "id": 50,
+      "phone": "8081036468",
+      "role": "assistant",
+      "created_at": "2026-03-19 18:57:40"
+    },
+    {
+      "id": 49,
+      "phone": "6294854141",
+      "role": "assistant",
+      "created_at": "2026-03-19 18:57:32"
+    },
+    {
+      "id": 48,
+      "phone": "9472551780",
+      "role": "assistant",
+      "created_at": "2026-03-19 18:57:23"
+    },
+    {
+      "id": 47,
+      "phone": "6294854141",
+      "role": "assistant",
+      "created_at": "2026-03-19 18:52:48"
+    },
+    {
+      "id": 46,
+      "phone": "2202934863",
+      "role": "user",
+      "created_at": "2026-03-19 18:52:46"
+    },
+    {
+      "id": 45,
+      "phone": "6294854141",
+      "role": "user",
+      "created_at": "2026-03-19 18:52:45"
+    },
+    {
+      "id": 44,
+      "phone": "6294854141",
+      "role": "assistant",
+      "created_at": "2026-03-19 18:52:31"
+    },
+    {
+      "id": 43,
+      "phone": "2202934863",
+      "role": "user",
+      "created_at": "2026-03-19 18:52:29"
+    }
+  ],
+  "leads": [
+    {
+      "id": 1,
+      "phone": "6294854141",
+      "name": "vivek"
+    }
+  ]
+}

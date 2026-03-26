@@ -1,0 +1,11 @@
+node_modules/
+rapidsend.db
+.env
+backend/uploads/
+backend/sessions/
+backend/pdfs/
+logs/
+dist/
+frontend/dist/
+frontend/node_modules/
+*.log

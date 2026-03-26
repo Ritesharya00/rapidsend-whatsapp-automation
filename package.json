@@ -1,0 +1,13 @@
+{
+  "name": "rapidsend-workspace",
+  "private": true,
+  "scripts": {
+    "backend": "cd rapidsend && npm run backend",
+    "frontend": "cd rapidsend/frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.14"
+  }
+}

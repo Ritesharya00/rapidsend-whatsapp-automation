@@ -1,0 +1,36 @@
+{
+  "messages": [
+    {
+      "id": 1,
+      "phone": "9472551780",
+      "role": "assistant",
+      "content": "Hello Ritesh! 👋 / Namaskar Ritesh ji! 🙏\n\nWe are reaching out to share an exciting PCD Pharma franchise opportunity.\nHum aapko ek behad achha PCD Pharma franchise opportunity ke baare mein batana chahte hain.\n\nPlease review the attached PDF for complete details.\nKripya attached PDF mein poori jaankari dekhen.\n\nAre you interested? / Kya aap interested hain?\n\n1️⃣ Yes, I am interested / Haan, interested hoon\n2️⃣ No, not at the moment / Nahi, abhi nahi"
+    },
+    {
+      "id": 4,
+      "phone": "9472551780",
+      "role": "assistant",
+      "content": "Hello Ritesh! 👋\n\nWe are reaching out to share an exciting PCD Pharma franchise opportunity.\n\nPlease review the attached PDF for complete details.\n\nAre you interested?\n\n1️⃣ Yes, I am interested\n2️⃣ No, not at the moment"
+    },
+    {
+      "id": 9,
+      "phone": "9472551780",
+      "role": "assistant",
+      "content": "reply karna kuch bhi"
+    },
+    {
+      "id": 48,
+      "phone": "9472551780",
+      "role": "assistant",
+      "content": "Hello Ritesh! 👋\n\nWe are reaching out to share an exciting PCD Pharma franchise opportunity.\n\nPlease review the attached PDF for complete details.\n\nAre you interested?\n\n1️⃣ Yes, I am interested\n2️⃣ No, not at the moment"
+    }
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "phone": "9472551780",
+      "name": "Ritesh",
+      "status": "active"
+    }
+  ]
+}

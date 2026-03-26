@@ -1,0 +1,32 @@
+[
+  {
+    "phone": "8081036468",
+    "content": "Testing from Node script",
+    "message_id": "3EB00AD77E26CDDEA044C1",
+    "status": "sent"
+  },
+  {
+    "phone": "9472551780",
+    "content": "reply karna kuch bhi",
+    "message_id": null,
+    "status": "sent"
+  },
+  {
+    "phone": "6294854141",
+    "content": "hi",
+    "message_id": null,
+    "status": "sent"
+  },
+  {
+    "phone": "6294854141",
+    "content": "hi",
+    "message_id": null,
+    "status": "sent"
+  },
+  {
+    "phone": "8081036468",
+    "content": "Hello maksudan! 👋\n\nWe are reaching out to share an exciting PCD Pharma franchise opportunity.\n\nPlease review the attached PDF for complete details.\n\nAre you interested?\n\n1️⃣ Yes, I am interested\n2️⃣ No, not at the moment",
+    "message_id": null,
+    "status": "sent"
+  }
+]

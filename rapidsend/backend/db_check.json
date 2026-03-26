@@ -1,0 +1,46 @@
+{
+  "convs": [
+    {
+      "phone": "9815828631",
+      "step": "INITIAL",
+      "status": "active"
+    },
+    {
+      "phone": "9855073654",
+      "step": "INITIAL",
+      "status": "active"
+    },
+    {
+      "phone": "9855257290",
+      "step": "INITIAL",
+      "status": "active"
+    }
+  ],
+  "msgs": [
+    {
+      "phone": "9815828631",
+      "role": "assistant",
+      "content": "Hello New! 👋\n\nKya aap apni 💊medicine sales par better margin earn karna chahte hain?\n\nHum ek  PCD pharmaceutical company hain, jo 2018 India bhar mein quality medicines supply kar rahe hain\n\nAb hum retailers ko direct wholesale prices par medicines provide kar rahe hain — bina kisi ❌ third-party commission ke\n\nAapke reference ke liye product list aur pricing details saath mein share ki gayi hain\n\nAgar aapko interest ho ya koi  query ho, toh directly contact kar sakte hain\n📞 +91 8081036468\n\nSay \"YES\" to getting the product catalogue😊"
+    },
+    {
+      "phone": "9855073654",
+      "role": "assistant",
+      "content": "Hello Arora! 👋\n\nKya aap apni 💊medicine sales par better margin earn karna chahte hain?\n\nHum ek  PCD pharmaceutical company hain, jo 2018 India bhar mein quality medicines supply kar rahe hain\n\nAb hum retailers ko direct wholesale prices par medicines provide kar rahe hain — bina kisi ❌ third-party commission ke\n\nAapke reference ke liye product list aur pricing details saath mein share ki gayi hain\n\nAgar aapko interest ho ya koi  query ho, toh directly contact kar sakte hain\n📞 +91 8081036468\n\nSay \"YES\" to getting the product catalogue😊"
+    },
+    {
+      "phone": "9855257290",
+      "role": "assistant",
+      "content": "Hello Makkar! 👋\n\nKya aap apni 💊medicine sales par better margin earn karna chahte hain?\n\nHum ek  PCD pharmaceutical company hain, jo 2018 India bhar mein quality medicines supply kar rahe hain\n\nAb hum retailers ko direct wholesale prices par medicines provide kar rahe hain — bina kisi ❌ third-party commission ke\n\nAapke reference ke liye product list aur pricing details saath mein share ki gayi hain\n\nAgar aapko interest ho ya koi  query ho, toh directly contact kar sakte hain\n📞 +91 8081036468\n\nSay \"YES\" to getting the product catalogue😊"
+    },
+    {
+      "phone": "9472551780",
+      "role": "assistant",
+      "content": "Hello Ritesh! 👋\n\nKya aap apni 💊medicine sales par better margin earn karna chahte hain?\n\nHum ek  PCD pharmaceutical company hain, jo 2018 India bhar mein quality medicines supply kar rahe hain\n\nAb hum retailers ko direct wholesale prices par medicines provide kar rahe hain — bina kisi ❌ third-party commission ke\n\nAapke reference ke liye product list aur pricing details saath mein share ki gayi hain\n\nAgar aapko interest ho ya koi  query ho, toh directly contact kar sakte hain\n📞 +91 8081036468\n\nSay \"YES\" to getting the product catalogue😊"
+    },
+    {
+      "phone": "8081036468",
+      "role": "assistant",
+      "content": "Hello Mks! 👋\n\nKya aap apni 💊medicine sales par better margin earn karna chahte hain?\n\nHum ek  PCD pharmaceutical company hain, jo 2018 India bhar mein quality medicines supply kar rahe hain\n\nAb hum retailers ko direct wholesale prices par medicines provide kar rahe hain — bina kisi ❌ third-party commission ke\n\nAapke reference ke liye product list aur pricing details saath mein share ki gayi hain\n\nAgar aapko interest ho ya koi  query ho, toh directly contact kar sakte hain\n📞 +91 8081036468\n\nSay \"YES\" to getting the product catalogue😊"
+    }
+  ]
+}

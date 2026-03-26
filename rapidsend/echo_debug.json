@@ -1,0 +1,109 @@
+{
+  "msgs": [
+    {
+      "id": 69,
+      "phone": "8544052238",
+      "role": "assistant",
+      "content": "Investment capacity?\n\n1️⃣ 1L-2L\n2️⃣ 2L-5L\n3️⃣ 5L-10L\n4️⃣ 10L+",
+      "created_at": "2026-03-19 20:03:28"
+    },
+    {
+      "id": 70,
+      "phone": "8544052238",
+      "role": "assistant",
+      "content": "Business preference?\n\n1️⃣ Franchise\n2️⃣ Distribution\n3️⃣ Retail Shop\n4️⃣ Other",
+      "created_at": "2026-03-19 20:03:28"
+    },
+    {
+      "id": 67,
+      "phone": "8544052238",
+      "role": "user",
+      "content": "What",
+      "created_at": "2026-03-19 20:03:26"
+    },
+    {
+      "id": 68,
+      "phone": "8544052238",
+      "role": "user",
+      "content": "What",
+      "created_at": "2026-03-19 20:03:26"
+    },
+    {
+      "id": 65,
+      "phone": "8544052238",
+      "role": "assistant",
+      "content": "And your city?",
+      "created_at": "2026-03-19 20:03:07"
+    },
+    {
+      "id": 66,
+      "phone": "8544052238",
+      "role": "assistant",
+      "content": "Which state are you from?",
+      "created_at": "2026-03-19 20:03:07"
+    },
+    {
+      "id": 64,
+      "phone": "8544052238",
+      "role": "user",
+      "content": "Yes",
+      "created_at": "2026-03-19 20:03:06"
+    },
+    {
+      "id": 63,
+      "phone": "8544052238",
+      "role": "user",
+      "content": "Yes",
+      "created_at": "2026-03-19 20:03:05"
+    },
+    {
+      "id": 62,
+      "phone": "8544052238",
+      "role": "assistant",
+      "content": "Hello Bittu! 👋\n\nWe are reaching out to share an exciting PCD Pharma franchise opportunity.\n\nPlease review the attached PDF for complete details.\n\nAre you interested?\n\n1️⃣ Yes, I am interested\n2️⃣ No, not at the moment",
+      "created_at": "2026-03-19 19:50:49"
+    },
+    {
+      "id": 61,
+      "phone": "6294854141",
+      "role": "assistant",
+      "content": "Thank you so much vivek! 🙏\nOur team will contact you within 24 hours.",
+      "created_at": "2026-03-19 19:42:26"
+    },
+    {
+      "id": 57,
+      "phone": "6294854141",
+      "role": "assistant",
+      "content": "Hello vivek! 👋\n\nWe are reaching out to share an exciting PCD Pharma franchise opportunity.\n\nPlease review the attached PDF for complete details.\n\nAre you interested?\n\n1️⃣ Yes, I am interested\n2️⃣ No, not at the moment",
+      "created_at": "2026-03-19 19:42:01"
+    },
+    {
+      "id": 53,
+      "phone": "9472551780",
+      "role": "assistant",
+      "content": "massage send karo kuch bhi",
+      "created_at": "2026-03-19 19:21:59"
+    },
+    {
+      "id": 52,
+      "phone": "8304332693",
+      "role": "user",
+      "content": "yes",
+      "created_at": "2026-03-19 18:57:59"
+    },
+    {
+      "id": 51,
+      "phone": "8304332693",
+      "role": "user",
+      "content": "1",
+      "created_at": "2026-03-19 18:57:43"
+    },
+    {
+      "id": 50,
+      "phone": "8081036468",
+      "role": "assistant",
+      "content": "Hello maksudan! 👋\n\nWe are reaching out to share an exciting PCD Pharma franchise opportunity.\n\nPlease review the attached PDF for complete details.\n\nAre you interested?\n\n1️⃣ Yes, I am interested\n2️⃣ No, not at the moment",
+      "created_at": "2026-03-19 18:57:40"
+    }
+  ]
+}

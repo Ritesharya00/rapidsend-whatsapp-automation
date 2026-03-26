@@ -1,0 +1,7 @@
+{
+  "ignore": [
+    "backend/sessions/*",
+    "backend/logs/*",
+    "backend/uploads/*"
+  ]
+}
